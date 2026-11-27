@@ -209,27 +209,28 @@
     },
     {
       "name": "DELETE",
-      "item": []
-    },
-    {
-      "name": "Delete menu",
-      "request": {
-        "method": "DELETE",
-        "header": [],
-        "url": {
-          "raw": "http://localhost:3000/menus/6b08d91d218893e73391c85b",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "3000",
-          "path": [
-            "menus",
-            "6b08d91d218893e73391c85b"
-          ]
+      "item": [
+        {
+          "name": "Delete menu",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/menus/6b08d91d218893e73391c85b",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "menus",
+                "6b08d91d218893e73391c85b"
+              ]
+            }
+          },
+          "response": []
         }
-      },
-      "response": []
+      ]
     }
   ]
 }
