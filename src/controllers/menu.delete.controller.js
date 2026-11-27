@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 const Menu = require("../models/menu.model");
 
-// DELETE /menus/:id
+
 const deleteMenu = async (req, res) => {
   try {
     const { id } = req.params;

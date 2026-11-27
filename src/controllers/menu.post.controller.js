@@ -1,6 +1,6 @@
 const Menu = require("../models/menu.model");
 
-// POST /menus
+
 const createMenu = async (req, res) => {
   try {
     const menu = await Menu.create(req.body);

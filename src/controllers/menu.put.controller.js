@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 const Menu = require("../models/menu.model");
 
-// PUT /menus/:id
+
 const updateMenu = async (req, res) => {
   try {
     const { id } = req.params;

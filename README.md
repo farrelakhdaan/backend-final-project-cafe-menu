@@ -84,3 +84,6 @@ docs/              file presentasi (PDF)
 
 ## Pengujian
 Import file `postman/cafe-menu-api.postman_collection.json` ke Postman.
+
+## Video Presentasi
+https://youtu.be/UrZcacC0aEY?si=OLPVcyqKMzzivw4k

@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 const Menu = require("../models/menu.model");
 
-// GET /menus  (bisa ?search=latte&category=coffee&minPrice=10000&maxPrice=30000&isAvailable=true)
+
 const getMenus = async (req, res) => {
   try {
     const { search, category, minPrice, maxPrice, isAvailable } = req.query;
@@ -26,7 +26,7 @@ const getMenus = async (req, res) => {
   }
 };
 
-// GET /menus/:id
+
 const getMenuById = async (req, res) => {
   try {
     const { id } = req.params;
